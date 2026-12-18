@@ -13,7 +13,6 @@ public class Document {
     public Path getSourcePath() { return sourcePath; }
     public void setSourcePath(Path sourcePath) { this.sourcePath = sourcePath; }
 
-    public Path getOutputDir() { return outputDir; }
     public void setOutputDir(Path outputDir) { this.outputDir = outputDir; }
 
     public String getContent() { return content; }

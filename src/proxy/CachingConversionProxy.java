@@ -28,7 +28,7 @@ public class CachingConversionProxy implements ConversionService {
     }
 
     private String buildKey(Document document) {
-        return document.getSourcePath().toAbsolutePath().toString()
+        return document.getSourcePath().toAbsolutePath()
                 + "|" + document.getFormat()
                 + "|" + document.isLineNumbers();
     }

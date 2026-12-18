@@ -13,7 +13,6 @@ import java.nio.file.Path;
 import java.nio.file.Paths;
 import java.util.List;
 import java.util.Map;
-import java.util.Scanner;
 import java.util.stream.Collectors;
 
 public class Main {
@@ -26,8 +25,6 @@ public class Main {
 
     public static void main(String[] args) throws IOException {
         System.out.println("===== Конвертер-нормализатор документов =====\n");
-
-        Scanner scanner = new Scanner(System.in);
 
         if (!prepareDirectories()) return;
 
