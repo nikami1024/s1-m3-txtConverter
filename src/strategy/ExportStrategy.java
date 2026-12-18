@@ -1,4 +1,7 @@
 package strategy;
 
-public class ExportStrategy {
+import model.Document;
+
+public interface ExportStrategy {
+    String export(Document document);
 }

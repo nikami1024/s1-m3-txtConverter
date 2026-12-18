@@ -1,4 +1,5 @@
 package decorator;
 
-public class Output {
+public interface Output {
+    String render();
 }
